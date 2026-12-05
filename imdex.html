@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROFMASSAGE — студия массажа и СПА в центре Ижевска</title>
+  <meta name="description" content="Профессиональный массаж тела и лица, кедровая бочка, парные СПА-программы и подарочные сертификаты в Ижевске на ул. Пушкинской, 233. Пробный сеанс — 1 500 ₽." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+          },
+          colors: {
+            cream: '#F7F5F0',
+            sand: '#EFEBE2',
+            espresso: '#26211E',
+            muted: '#6D655E',
+            sage: '#4A6355',
+            sageHover: '#3A4F43',
+            gold: '#A67C52',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-cream text-espresso antialiased selection:bg-sage selection:text-white">
+
+  <!-- Шапка -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-stone-200/80">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div>
+        <div class="font-serif text-lg sm:text-xl font-semibold tracking-wide text-espresso">PROFMASSAGE</div>
+        <div class="text-[11px] text-muted">Ижевск, ул. Пушкинская, 233</div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+79508172168" class="hidden sm:flex flex-col text-right">
+          <span class="text-sm font-semibold text-espresso hover:text-sage transition">+7 (950) 817-21-68</span>
+          <span class="text-[11px] text-muted">Ежедневно • Вход с ул. Пушкинской</span>
+        </a>
+        <button onclick="openModal('Запись на массаж / СПА')" class="bg-sage hover:bg-sageHover text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl transition shadow-sm">
+          Записаться
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="pt-8 pb-12 sm:pt-14 sm:pb-16 px-4">
+    <div class="max-w-5xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex flex-wrap items-center gap-2 bg-white border border-stone-200 px-3 py-1.5 rounded-full text-xs font-medium text-espresso">
+          <span class="text-amber-500">★ 5.0</span>
+          <span class="text-stone-300">|</span>
+          <span>Хорошее место 2026 • 319 оценок на Яндексе</span>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-[42px] leading-[1.15] font-semibold text-espresso">
+          Позаботимся о твоей нервной системе и теле в центре Ижевска
+        </h1>
+
+        <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+          Квалифицированные мастера ручного массажа тела и лица, кедровая бочка, парные СПА-программы и подарочные сертификаты. Начните знакомство со студией с пробного сеанса за <span class="text-espresso font-semibold">1 500 ₽</span>.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <button onclick="openModal('Пробный массаж 30 мин (1 500 ₽)')" class="bg-sage hover:bg-sageHover text-white font-medium px-6 py-3.5 rounded-xl transition text-center shadow-sm">
+            Записаться на пробный сеанс — 1 500 ₽
+          </button>
+          <a href="#prices" class="bg-white hover:bg-stone-50 text-espresso border border-stone-200 font-medium px-6 py-3.5 rounded-xl transition text-center">
+            Смотреть прайс и СПА
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-stone-200/80 text-xs sm:text-sm">
+          <div>
+            <div class="font-semibold text-espresso">1 500 ₽</div>
+            <div class="text-muted">Пробный массаж 30 мин для новых гостей</div>
+          </div>
+          <div>
+            <div class="font-semibold text-espresso">Выгода до 15%</div>
+            <div class="text-muted">При покупке абонемента на 5 или 10 сеансов</div>
+          </div>
+          <div>
+            <div class="font-semibold text-espresso">Для двоих</div>
+            <div class="text-muted">Парные СПА-ритуалы и девичники</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка быстрой записи -->
+      <div class="lg:col-span-5 bg-white p-6 sm:p-7 rounded-2xl border border-stone-200/90 shadow-sm">
+        <div class="text-xs font-semibold uppercase tracking-wider text-sage mb-1">Быстрая запись</div>
+        <h2 class="font-serif text-xl font-semibold mb-1.5">Подберём мастера и время</h2>
+        <p class="text-xs sm:text-sm text-muted mb-5">Выберите услугу — администратор напишет или перезвонит и предложит ближайшие свободные окна.</p>
+
+        <form onsubmit="handleFormSubmit(event)" class="space-y-3.5">
+          <div>
+            <label class="block text-xs font-medium text-muted mb-1">Что интересует?</label>
+            <select name="service" class="w-full bg-cream/70 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-sage">
+              <option value="Пробный массаж 30 мин (1 500 ₽)">Пробный массаж 30 мин — 1 500 ₽</option>
+              <option value="Классический массаж тела (от 2 600 ₽)">Классический массаж тела — от 2 600 ₽</option>
+              <option value="Скульптурно-буккальный массаж лица (2 900 ₽)">Массаж лица + маска — от 2 300 ₽</option>
+              <option value="Парная СПА-программа (от 8 700 ₽)">Парная СПА-программа — от 8 700 ₽</option>
+              <option value="Подарочный сертификат">Подарочный сертификат</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted mb-1">Ваше имя</label>
+            <input type="text" name="name" required placeholder="Например, Елена" class="w-full bg-cream/70 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-sage" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted mb-1">Телефон или Telegram / ВК</label>
+            <input type="text" name="contact" required placeholder="+7 (___) ___-__-__" class="w-full bg-cream/70 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-sage" />
+          </div>
+          <button type="submit" class="w-full bg-sage hover:bg-sageHover text-white font-medium py-3 rounded-xl transition">
+            Выбрать свободное окно
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Удобный прайс с вкладками вместо длинного Taplink -->
+  <section id="prices" class="py-12 sm:py-16 px-4 bg-white border-y border-stone-200/80">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-3">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso">Услуги и цены</h2>
+          <p class="text-sm text-muted mt-1">Удобное меню без бесконечного списка — выберите нужное направление</p>
+        </div>
+      </div>
+
+      <!-- Вкладки категорий -->
+      <div class="flex flex-wrap gap-2 mb-7" id="priceTabs">
+        <button onclick="switchTab('body', this)" class="tab-btn bg-sage text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-xl transition">
+          Массаж тела
+        </button>
+        <button onclick="switchTab('face', this)" class="tab-btn bg-cream text-espresso hover:bg-sand text-xs sm:text-sm font-medium px-4 py-2 rounded-xl transition">
+          Массаж лица
+        </button>
+        <button onclick="switchTab('spa', this)" class="tab-btn bg-cream text-espresso hover:bg-sand text-xs sm:text-sm font-medium px-4 py-2 rounded-xl transition">
+          СПА-программы
+        </button>
+        <button onclick="switchTab('duo', this)" class="tab-btn bg-cream text-espresso hover:bg-sand text-xs sm:text-sm font-medium px-4 py-2 rounded-xl transition">
+          Для двоих и девичники
+        </button>
+      </div>
+
+      <!-- Вкладка 1: Массаж тела -->
+      <div id="tab-body" class="tab-panel grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl border border-sage/30 bg-cream/60 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] font-semibold uppercase text-sage">Для новых клиентов</span>
+              <span class="text-base font-bold text-sage">1 500 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Пробный классический массаж</h3>
+            <p class="text-xs text-muted mt-1.5">30 минут • Идеальный способ познакомиться со студией и мастером.</p>
+          </div>
+          <button onclick="openModal('Пробный массаж 30 мин (1 500 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">60 / 90 минут</span>
+              <span class="text-base font-bold text-espresso">3 000 / 3 800 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Классический массаж всего тела</h3>
+            <p class="text-xs text-muted mt-1.5">Абонемент на 5 сеансов (60 мин) — 14 500 ₽, на 10 сеансов — 27 500 ₽.</p>
+          </div>
+          <button onclick="openModal('Классический массаж тела')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Выбрать время →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">60 минут</span>
+              <span class="text-base font-bold text-espresso">2 700 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Лимфодренажный массаж</h3>
+            <p class="text-xs text-muted mt-1.5">Снятие отёчности и лёгкость в теле. Курс 5 процедур — 13 000 ₽.</p>
+          </div>
+          <button onclick="openModal('Лимфодренажный массаж (2 700 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Выбрать время →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">30 / 60 минут</span>
+              <span class="text-base font-bold text-espresso">1 900 / 2 900 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Антицеллюлитный массаж</h3>
+            <p class="text-xs text-muted mt-1.5">Проработка проблемных зон. Курс 10 процедур (60 мин) — 26 500 ₽.</p>
+          </div>
+          <button onclick="openModal('Антицеллюлитный массаж')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Выбрать время →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">30 / 60 минут</span>
+              <span class="text-base font-bold text-espresso">2 000 / 2 800 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Медовый массаж</h3>
+            <p class="text-xs text-muted mt-1.5">Тонус кожи и глубокий прогрев. Курс 5 сеансов (60 мин) — 13 500 ₽.</p>
+          </div>
+          <button onclick="openModal('Медовый массаж')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Выбрать время →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">45 минут</span>
+              <span class="text-base font-bold text-espresso">2 300 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Детский массаж</h3>
+            <p class="text-xs text-muted mt-1.5">Бережная проработка. Абонемент на 10 процедур — 20 000 ₽.</p>
+          </div>
+          <button onclick="openModal('Детский массаж (2 300 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Выбрать время →</button>
+        </div>
+      </div>
+
+      <!-- Вкладка 2: Массаж лица -->
+      <div id="tab-face" class="tab-panel hidden grid sm:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">45 минут</span>
+              <span class="text-base font-bold text-espresso">2 300 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Классический массаж лица + альгинатная маска</h3>
+            <p class="text-xs text-muted mt-1.5">Свежий цвет лица и расслабление мышц. Курс 5 процедур — 11 000 ₽.</p>
+          </div>
+          <button onclick="openModal('Классический массаж лица (2 300 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">60 минут</span>
+              <span class="text-base font-bold text-espresso">2 700 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Хиропластический массаж лица + маска</h3>
+            <p class="text-xs text-muted mt-1.5">Лифтинг-эффект и снятие отёков. Курс 5 процедур — 13 000 ₽.</p>
+          </div>
+          <button onclick="openModal('Хиропластический массаж лица (2 700 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">75 минут</span>
+              <span class="text-base font-bold text-espresso">2 900 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Скульптурно-буккальный массаж + маска</h3>
+            <p class="text-xs text-muted mt-1.5">Глубокая проработка овала лица. Курс 5 процедур — 14 000 ₽.</p>
+          </div>
+          <button onclick="openModal('Скульптурно-буккальный массаж лица (2 900 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+      </div>
+
+      <!-- Вкладка 3: СПА-программы -->
+      <div id="tab-spa" class="tab-panel hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">1ч 45м</span>
+              <span class="text-base font-bold text-espresso">4 500 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">СПА с кедровой бочкой</h3>
+            <p class="text-xs text-muted mt-1.5">Кедровая бочка (30 мин), скрабирование (15 мин) и общий массаж (60 мин). Версия с массажем 90 мин — 5 300 ₽.</p>
+          </div>
+          <button onclick="openModal('СПА с кедровой бочкой (4 500 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">2ч 20м</span>
+              <span class="text-base font-bold text-espresso">7 850 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Программа «Счастливый день»</h3>
+            <p class="text-xs text-muted mt-1.5">Кедровая бочка, пилинг мягким скрабом, комплексный массаж спины, рук и головы.</p>
+          </div>
+          <button onclick="openModal('СПА-программа Счастливый день (7 850 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">2ч 30м</span>
+              <span class="text-base font-bold text-espresso">5 950 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Программа «Детокс»</h3>
+            <p class="text-xs text-muted mt-1.5">Полная перезагрузка, очищение и завершающая чайная церемония.</p>
+          </div>
+          <button onclick="openModal('СПА-программа Детокс (5 950 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Записаться →</button>
+        </div>
+      </div>
+
+      <!-- Вкладка 4: Парные СПА и девичники -->
+      <div id="tab-duo" class="tab-panel hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">1ч 50м • Для двоих</span>
+              <span class="text-base font-bold text-espresso">8 700 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Парная программа «Восстановление»</h3>
+            <p class="text-xs text-muted mt-1.5">Кедровая бочка для двоих, скрабирование всего тела, общий массаж и чайная церемония.</p>
+          </div>
+          <button onclick="openModal('Парная СПА-программа Восстановление (8 700 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Забронировать →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">2ч 30м • Для двоих</span>
+              <span class="text-base font-bold text-espresso">13 900 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">Романтический ритуал «Дерево любви»</h3>
+            <p class="text-xs text-muted mt-1.5">Кедровая бочка, скраб, массаж тела 60 мин, массаж головы и стоп, парафинотерапия рук и ног, чай.</p>
+          </div>
+          <button onclick="openModal('Парная СПА-программа Дерево любви (13 900 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Забронировать →</button>
+        </div>
+
+        <div class="p-5 rounded-2xl border border-stone-200 bg-cream/40 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start gap-2 mb-1">
+              <span class="text-[11px] text-muted">3ч 30м • Для 3-х</span>
+              <span class="text-base font-bold text-espresso">15 455 ₽</span>
+            </div>
+            <h3 class="font-semibold text-base text-espresso">СПА-девичник для троих</h3>
+            <p class="text-xs text-muted mt-1.5">Три с половиной часа полного релакса, уходовых процедур и уютного отдыха в кругу подруг.</p>
+          </div>
+          <button onclick="openModal('СПА-девичник для троих (15 455 ₽)')" class="mt-4 text-left text-sm font-medium text-sage hover:underline">Забронировать →</button>
+        </div>
+      </div>
+
+      <!-- Баннер сертификатов -->
+      <div class="mt-8 p-5 sm:p-6 rounded-2xl bg-sand border border-stone-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-gold mb-1">Идеальный подарок</div>
+          <h3 class="font-serif text-lg sm:text-xl font-semibold text-espresso">Подарочные и новогодние сертификаты от 1 000 ₽</h3>
+          <p class="text-sm text-muted mt-1">На любую сумму или конкретную СПА-программу — оформим за 5 минут.</p>
+        </div>
+        <button onclick="openModal('Оформить подарочный сертификат')" class="bg-espresso hover:bg-stone-800 text-white text-xs sm:text-sm font-medium px-5 py-3 rounded-xl whitespace-nowrap transition">
+          Заказать сертификат
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты и подвал -->
+  <footer class="bg-espresso text-stone-300 py-10 px-4">
+    <div class="max-w-5xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-serif text-lg font-semibold text-white mb-2">PROFMASSAGE</div>
+        <p class="text-stone-400 text-xs leading-relaxed">Студия профессионального массажа и СПА в Ижевске. Хорошее место 2026 по версии Яндекс.Карт.</p>
+      </div>
+      <div class="space-y-1.5">
+        <div class="text-white font-medium">Адрес</div>
+        <p class="text-stone-400">г. Ижевск, ул. Пушкинская, 233 (1 этаж)</p>
+        <p class="text-stone-400">Вход со стороны улицы Пушкинской</p>
+      </div>
+      <div class="space-y-2">
+        <div class="text-white font-medium">Запись и соцсети</div>
+        <a href="tel:+79508172168" class="block text-base font-semibold text-white hover:text-emerald-300 transition">+7 (950) 817-21-68</a>
+        <div class="flex gap-4 text-xs pt-1">
+          <a href="https://vk.com/profmassagizh" target="_blank" rel="noopener noreferrer" class="text-stone-400 hover:text-white transition">ВКонтакте →</a>
+          <a href="https://yandex.ru/maps/org/profmassage/99458513199/" target="_blank" rel="noopener noreferrer" class="text-stone-400 hover:text-white transition">Яндекс.Карты →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Фирменная подпись студии -->
+    <div class="max-w-5xl mx-auto mt-8 pt-6 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-500">
+      <div>© 2026 Студия «PROFMASSAGE», Ижевск. Демо-прототип.</div>
+      <a href="https://skovtech.ru" target="_blank" rel="noopener noreferrer" class="tracking-widest uppercase font-medium text-stone-400 hover:text-white transition">
+        ENGINEERED BY <span class="text-emerald-400">SKOV TECHNOLOGIES</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Модальное окно -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 relative shadow-xl">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-muted hover:text-espresso text-2xl leading-none">&times;</button>
+      <div class="text-xs font-semibold text-sage uppercase tracking-wider mb-1">Запись в студию</div>
+      <h3 id="modalTitle" class="font-serif text-xl font-semibold text-espresso mb-2">Запись на массаж</h3>
+      <p class="text-xs text-muted mb-4">Оставьте контакт — администратор подберёт удобное время и мастера.</p>
+
+      <form onsubmit="handleFormSubmit(event)" class="space-y-3">
+        <input type="text" name="name" required placeholder="Ваше имя" class="w-full bg-cream/70 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-sage" />
+        <input type="text" name="contact" required placeholder="Телефон или Telegram / ВК" class="w-full bg-cream/70 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-sage" />
+        <button type="submit" class="w-full bg-sage hover:bg-sageHover text-white font-medium py-3 rounded-xl transition">
+          Отправить заявку
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Уведомление -->
+  <div id="toast" class="fixed bottom-4 right-4 z-50 hidden bg-espresso text-white text-sm px-4 py-3 rounded-xl shadow-lg">
+    Заявка отправлена! Администратор PROFMASSAGE свяжется с вами в ближайшее время.
+  </div>
+
+  <script>
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('tab-' + tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('bg-sage', 'text-white');
+        b.classList.add('bg-cream', 'text-espresso');
+      });
+      btn.classList.remove('bg-cream', 'text-espresso');
+      btn.classList.add('bg-sage', 'text-white');
+    }
+
+    const modal = document.getElementById('bookingModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const toast = document.getElementById('toast');
+
+    function openModal(title) {
+      modalTitle.textContent = title;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      closeModal();
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4000);
+    }
+  </script>
+</body>
+</html>
